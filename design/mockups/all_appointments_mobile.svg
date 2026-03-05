@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="375" height="800" viewBox="0 0 375 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style><![CDATA[
+      .bg{fill:#0b0f12}
+      .header{fill:#313a3f}
+      .card{fill:#2f3437}
+      .text{fill:#efe7db;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+      .muted{fill:#cfc7bd}
+      .accent{fill:#b79b78}
+      .small{font-size:12px}
+      .title{font-size:18px;font-weight:700}
+    ]]></style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="375" height="800"/>
+  <rect class="header" x="0" y="0" width="375" height="56"/>
+  <circle cx="28" cy="28" r="12" fill="#dde2df" opacity="0.12"/>
+  <text x="60" y="34" class="text small">Church Appointment</text>
+
+  <g transform="translate(12,72)">
+    <rect class="card" x="0" y="0" width="351" height="92" rx="10"/>
+    <text x="16" y="28" class="title text">Welcome June Chrysler</text>
+    <text x="16" y="54" class="text small muted">Your Appointments · + Add Appointment</text>
+
+    <rect class="card" x="0" y="116" width="351" height="260" rx="10"/>
+    <text x="16" y="150" class="title text">All Appointments</text>
+
+    <!-- rows newest-top -->
+    <g transform="translate(0,170)">
+      <rect x="8" y="0" width="335" height="60" rx="8" fill="#222527"/>
+      <text x="22" y="28" class="text small">Jan 07, 2026 · 10:30 AM</text>
+      <rect x="250" y="14" width="76" height="28" rx="6" fill="#b79b78"/>
+      <text x="270" y="33" class="text small" style="fill:#111">Confirmed</text>
+
+      <rect x="8" y="72" width="335" height="60" rx="8" fill="#1f2224"/>
+      <text x="22" y="100" class="text small muted">Jan 05, 2026 · 09:00 AM</text>
+      <rect x="250" y="86" width="76" height="28" rx="6" fill="#3a3f42"/>
+      <text x="268" y="104" class="text small" style="fill:#bfb7aa">Pending</text>
+    </g>
+
+    <rect class="card" x="0" y="390" width="351" height="88" rx="10"/>
+    <text x="16" y="422" class="title text">Our Services</text>
+    <g transform="translate(0,430)">
+      <rect x="14" y="8" width="84" height="30" rx="8" fill="#25292b"/>
+      <text x="36" y="28" class="text small">Wedding</text>
+    </g>
+
+  </g>
+</svg>
